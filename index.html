@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Registration Form</h1>
+<p>Please fill out this form with the required information</p>
+    <form method="post" action="registrate con nocotros con nosotros.co">
+        <fieldset>
+            <label for="first-name">Enter Your First Name: 
+                <input id="first-name" name="first-name" type="text" required/></label>
+            <label for="last-name">Enter Your Last Name: 
+                <input  id="last-name" name="last-name" type="text" required /></label>
+            <label for="emial">Enter Your Email: 
+                <input id="emial" name="email" type="email" required/></label>
+            <label for="new-password">Create a New Password: 
+                <input id="new-password" name="password" type="password" pattern="[a-z0-5]{8,}" required/></label>
+        </fieldset>
+        <fieldset>
+            <legend>Account type (required)</legend>
+            <label for="personal-account">
+                <input id="personal-account" name="account-type" type="radio" class="inline"/>Personal</label>
+            <label for="business-account">
+                <input id="business-account" name="account-type" type="radio" class="inline" />Business</label>
+        </fieldset>
+        <fieldset>
+            <label for="profile-picture">Upload a profile picture: <input id="profile_picture" name="picture" type="file"></label>
+            <label for="age">Input your age (years): <input id="age" name="age" type="number" min="13" max="120" ></label>
+            <label for="referrer">
+                    How did you hear about us?
+                <select name="referrer" id="referrer">
+                    <option value="">(select one)</option>
+                    <option value="1">News </option>
+                    <option value="2">youTube channel</option>
+                    <option value="3">Forum</option>
+                    <option value="4">Other</option>
+                </select>
+            </label>
+            <label for="bio">
+                Provide a bio: <textarea id="bio" name="bio" rows="3" cols="30" placeholder="I like coding on the beach..."></textarea>
+            </label>
+        </fieldset>
+        <label for="terms-and-conditions">
+            <input id="terms-and-conditions" name="terms" type="checkbox" class="inline" required>I accpet the 
+            <a href="registrate con nosotros.co"> terms and conditions</a></label>
+        <input type="submit" value="submit"/>
+    </form>
+
+</body>
+</html>
